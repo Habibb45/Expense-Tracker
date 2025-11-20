@@ -9,8 +9,10 @@ class Expense {
   final double amount;
   final DateTime date;
 
-  Expense({required this.title, 
-  required this.amount,
-   required this.date,
-   required this.category});
+  Expense({
+    required this.title,
+    required this.amount,
+    required this.date,
+    required this.category,
+  });
 }
