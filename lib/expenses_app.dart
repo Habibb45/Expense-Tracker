@@ -11,10 +11,16 @@ class ExpensesApp extends StatefulWidget {
 class ExpensesAppState extends State<ExpensesApp> {
   final List<Expense> _registeredExpensesList = [
     Expense(
-      title: 'Burgerr',
+      title: 'Burger',
       amount: 5.0,
       date: DateTime.now(),
       category: Category.food,
+    ),
+    Expense(
+      title: 'Taxii',
+      amount: 15.45,
+      date: DateTime.now(),
+      category: Category.travel,
     ),
   ];
 
